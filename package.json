@@ -1,0 +1,13 @@
+{
+  "name": "merge-monsters-run",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Merge Monsters Run, a YouTube Playables lane runner.",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test/playtest.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.15.0"
+  }
+}
